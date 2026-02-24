@@ -17,7 +17,7 @@ export default function CategoryRow() {
       <div className="flex items-center justify-between">
         <h2 className="text-base font-semibold">Shop by category</h2>
         <Link href="/products" className="text-sm font-semibold text-black/60 hover:text-black">
-          View all
+          Все товары
         </Link>
       </div>
 

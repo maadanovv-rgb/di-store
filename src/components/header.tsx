@@ -234,7 +234,7 @@ export default function Header() {
                 onClick={() => setOpenMenu(false)}
                 className="rounded-2xl border border-black/10 bg-white px-4 py-3 text-sm font-semibold text-center"
               >
-                Cart
+                Корзина
               </Link>
             </div>
 

@@ -102,7 +102,7 @@ const matchesPrice = p.price >= min && p.price <= max;
           }}
           className="mt-2 text-xs font-semibold text-black/60 hover:text-black"
         >
-          Reset price
+          Сброс
         </button>
       </div>
     </div>
@@ -113,7 +113,7 @@ const matchesPrice = p.price >= min && p.price <= max;
       <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">Products</h1>
-          <p className="mt-1 text-sm text-black/60">DI Store catalog — фильтры как у большого ритейла</p>
+          <p className="mt-1 text-sm text-black/60">DI Store каталог</p>
         </div>
 
         <div className="flex items-center gap-2">
@@ -121,7 +121,7 @@ const matchesPrice = p.price >= min && p.price <= max;
             <input
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="Search products..."
+              placeholder="Поиск ..."
               className="h-11 w-full rounded-full border border-black/10 bg-white px-4 text-sm outline-none focus:border-black/30"
             />
           </div>
@@ -132,7 +132,7 @@ const matchesPrice = p.price >= min && p.price <= max;
             className="inline-flex h-11 items-center gap-2 rounded-full border border-black/10 bg-white px-4 text-sm font-semibold hover:bg-powder-100 lg:hidden"
           >
             <SlidersHorizontal size={18} />
-            Filters
+            Фильтры
           </button>
 
           <select
@@ -140,8 +140,8 @@ const matchesPrice = p.price >= min && p.price <= max;
             onChange={(e) => setSort(e.target.value as SortKey)}
             className="h-11 rounded-full border border-black/10 bg-white px-4 text-sm font-semibold outline-none focus:border-black/30"
           >
-            <option value="featured">Sort: Featured</option>
-            <option value="rating_desc">Rating (high)</option>
+            <option value="featured">Сортировка</option>
+            <option value="rating_desc">Рейтинг</option>
             <option value="price_asc">Price (low)</option>
             <option value="price_desc">Price (high)</option>
           </select>

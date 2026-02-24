@@ -25,7 +25,7 @@ export default function ProductRail({
           {subtitle ? <div className="text-sm text-black/60">{subtitle}</div> : null}
         </div>
         <Link href={href} className="text-sm font-semibold text-black/60 hover:text-black">
-          See more
+          Еще
         </Link>
       </div>
 
