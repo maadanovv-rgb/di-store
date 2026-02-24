@@ -21,7 +21,7 @@ export default function PromoCard({
   // пока не смонтировалось — показываем стабильную заглушку (одинаково везде)
   if (!mounted) {
     return (
-      <div className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-6 shadow-lg">
+      <div className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-6 shadow-sm">
         <div className="h-4 w-24 rounded bg-black/10" />
         <div className="mt-3 h-3 w-40 rounded bg-black/10" />
         <div className="pointer-events-none absolute -right-10 -bottom-10 h-32 w-32 rounded-full bg-powder-200/70 blur-2xl" />
@@ -32,7 +32,7 @@ export default function PromoCard({
   return (
     <Link
       href={href}
-      className="group relative overflow-hidden rounded-3xl border border-black/10 bg-white p-6 shadow-lg hover:bg-powder-100"
+      className="group relative overflow-hidden rounded-3xl border border-black/10 bg-white p-6 shadow-sm hover:bg-powder-100"
     >
       <div className="flex items-start justify-between gap-3">
         <div>

@@ -67,7 +67,7 @@ const matchesPrice = p.price >= min && p.price <= max;
               onClick={() => setCat(c.key)}
               className={clsx(
                 "rounded-full px-3 py-1.5 text-sm font-medium",
-                cat === c.key ? "bg-powder-300 shadow-lg" : "bg-white border border-black/10 hover:bg-powder-100"
+                cat === c.key ? "bg-powder-300 shadow-sm" : "bg-white border border-black/10 hover:bg-powder-100"
               )}
             >
               {c.label}
@@ -151,7 +151,7 @@ const matchesPrice = p.price >= min && p.price <= max;
       <div className="mt-6 grid gap-6 lg:grid-cols-[280px_1fr]">
         {/* Desktop filters */}
         <aside className="hidden lg:block">
-          <div className="rounded-3xl border border-black/10 bg-milk-50 p-5 shadow-lg">
+          <div className="rounded-3xl border border-black/10 bg-milk-50 p-5 shadow-sm">
             <div className="text-sm font-semibold">Filters</div>
             <div className="mt-4">{Filters}</div>
           </div>
@@ -179,7 +179,7 @@ const matchesPrice = p.price >= min && p.price <= max;
         />
         <div
           className={clsx(
-            "absolute inset-x-0 bottom-0 rounded-t-3xl bg-milk-100 shadow-lg transition-transform",
+            "absolute inset-x-0 bottom-0 rounded-t-3xl bg-milk-100 shadow-sm transition-transform",
             mobileFilters ? "translate-y-0" : "translate-y-full"
           )}
         >

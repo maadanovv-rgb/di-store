@@ -77,7 +77,7 @@ export default function Header() {
 
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2">
-              <div className="h-9 w-9 rounded-full bg-powder-300 shadow-lg" />
+              <div className="h-9 w-9 rounded-full bg-powder-300 shadow-sm" />
               <span className="text-base font-semibold tracking-tight sm:text-lg">
                 DI <span className="text-black/60">Store</span>
               </span>
@@ -167,7 +167,7 @@ export default function Header() {
                 className={clsx(
                     "whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium",
                     c.label === "Sale"
-                    ? "bg-powder-300 shadow-lg hover:bg-powder-200"
+                    ? "bg-powder-300 shadow-sm hover:bg-powder-200"
                     : "hover:bg-powder-100"
                 )}
                 >
@@ -200,13 +200,13 @@ export default function Header() {
         />
         <div
           className={clsx(
-            "absolute left-0 top-0 h-full w-[86%] max-w-sm bg-milk-100 shadow-lg transition-transform",
+            "absolute left-0 top-0 h-full w-[86%] max-w-sm bg-milk-100 shadow-sm transition-transform",
             openMenu ? "translate-x-0" : "-translate-x-full"
           )}
         >
           <div className="flex items-center justify-between border-b border-black/10 p-4">
             <Link href="/" className="flex items-center gap-2" onClick={() => setOpenMenu(false)}>
-              <div className="h-9 w-9 rounded-full bg-powder-300 shadow-lg" />
+              <div className="h-9 w-9 rounded-full bg-powder-300 shadow-sm" />
               <span className="text-base font-semibold">DI Store</span>
             </Link>
 
@@ -268,7 +268,7 @@ export default function Header() {
         />
         <div
           className={clsx(
-            "absolute inset-x-0 top-0 bg-milk-100 shadow-lg transition-transform",
+            "absolute inset-x-0 top-0 bg-milk-100 shadow-sm transition-transform",
             openSearch ? "translate-y-0" : "-translate-y-full"
           )}
         >

@@ -26,7 +26,7 @@ export default function CategoryRow() {
           <Link
             key={c.name}
             href={`/products`}
-            className="min-w-[150px] rounded-3xl border border-black/10 bg-white p-4 shadow-lg hover:bg-powder-100"
+            className="min-w-[150px] rounded-3xl border border-black/10 bg-white p-4 shadow-sm hover:bg-powder-100"
           >
             <div className="text-xl">{c.emoji}</div>
             <div className="mt-2 text-sm font-semibold">{c.name}</div>

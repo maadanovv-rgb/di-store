@@ -31,7 +31,7 @@ export default function CartPage() {
       </div>
 
       {items.length === 0 ? (
-        <div className="mt-10 rounded-3xl border border-black/10 bg-white p-6 shadow-lg">
+        <div className="mt-10 rounded-3xl border border-black/10 bg-white p-6 shadow-sm">
           <div className="text-lg font-semibold">Your cart is empty</div>
           <p className="mt-2 text-sm text-black/60">
             Go back to the catalog and add something cute ✨
@@ -50,7 +50,7 @@ export default function CartPage() {
             {items.map((it) => (
               <div
                 key={it.id}
-                className="flex gap-4 rounded-3xl border border-black/10 bg-white p-4 shadow-lg"
+                className="flex gap-4 rounded-3xl border border-black/10 bg-white p-4 shadow-sm"
               >
                   <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-white ring-1 ring-black/10">
 
@@ -110,7 +110,7 @@ export default function CartPage() {
             ))}
           </div>
 
-          <aside className="h-fit mt-10 rounded-3xl border border-black/10 bg-milk-50 p-5 shadow-lg">
+          <aside className="h-fit mt-10 rounded-3xl border border-black/10 bg-milk-50 p-5 shadow-sm">
             <div className="text-sm font-semibold">Summary</div>
 
             <div className="mt-4 space-y-2 text-sm">

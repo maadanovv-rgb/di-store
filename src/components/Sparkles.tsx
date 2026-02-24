@@ -18,7 +18,7 @@ export default function Sparkles() {
   const [stars, setStars] = useState<Star[]>([]);
 
   useEffect(() => {
-    const count = 70; // больше = заметнее
+    const count = 28; // больше = заметнее
     const generated: Star[] = Array.from({ length: count }, (_, i) => ({
       id: i,
       top: Math.random() * 100,
